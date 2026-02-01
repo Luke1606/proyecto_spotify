@@ -1,0 +1,37 @@
+Reporte de clientes
+
+Master
+- Canciones en listas de reproducción: 2
+- Artistas seguidos: 2
+- Artista que más escucha: BeyoncÃ©
+
+Samus
+- Canciones en listas de reproducción: 2
+- Artistas seguidos: 1
+- Artista que más escucha: Ed Sheeran
+
+Ezio
+- Canciones en listas de reproducción: 2
+- Artistas seguidos: 0
+- Artista que más escucha: Taylor Swift
+
+Marcus
+- Canciones en listas de reproducción: 6
+- Artistas seguidos: 1
+- Artista que más escucha: Shakira
+
+Laura
+- Canciones en listas de reproducción: 2
+- Artistas seguidos: 0
+- Artista que más escucha: Rihanna
+
+Nathan
+- Canciones en listas de reproducción: 4
+- Artistas seguidos: 2
+- Artista que más escucha: Ariana Grande
+
+l
+- Canciones en listas de reproducción: 0
+- Artistas seguidos: 0
+- Artista que más escucha: Ninguno
+

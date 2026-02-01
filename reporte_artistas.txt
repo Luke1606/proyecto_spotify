@@ -1,0 +1,18 @@
+Reporte de artistas
+
+Ed Sheeran: 1
+Taylor Swift: 1
+Rihanna: 1
+Ariana Grande: 1
+Justin Bieber: 1
+Gustavo Cerati: 1
+Jay-Z: 1
+Wyclef Jean: 2
+Adele: 1
+Beyoncé: 1
+Coldplay: 1
+Drake: 1
+Shakira: 9
+Bruno Mars: 1
+
+Total de canciones: 19

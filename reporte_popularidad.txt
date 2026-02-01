@@ -1,0 +1,16 @@
+Reporte de popularidad
+
+Ed Sheeran: 3
+Taylor Swift: 1
+Rihanna: 1
+Ariana Grande: 1
+Justin Bieber: 1
+Gustavo Cerati: 2
+Jay-Z: 1
+Wyclef Jean: 1
+Adele: 3
+Beyoncé: 1
+Coldplay: 1
+Drake: 3
+Shakira: 12
+Bruno Mars: 3

@@ -1,0 +1,83 @@
+Reporte de clientes
+
+Nombre: Master
+Tipo: Premium
+Listas de reproducción: 2 listas
+ - PlayList8: 1 contenidos
+   Contenido:
+    - Single Ladies de BeyoncÃ© (tipo: Cancion)
+ - PlayList6: 1 contenidos
+   Contenido:
+    - Fix You de Coldplay (tipo: Cancion)
+
+Nombre: Samus
+Tipo: Premium
+Listas de reproducción: 2 listas
+ - PlayList9: 2 contenidos
+   Contenido:
+    - Shape of You de Ed Sheeran (tipo: Cancion)
+    - Radio Ambulante - EP 100 de  (tipo: Podcast)
+ - PlayList5: 2 contenidos
+   Contenido:
+    - Hello de Adele (tipo: Cancion)
+    - La cruda verdad - EP 1 de  (tipo: Podcast)
+
+Nombre: Ezio
+Tipo: Regular
+Listas de reproducción: 1 listas
+ - PlayListRegular4: 4 contenidos
+   Contenido:
+    - Uptown Funk de Bruno Mars (tipo: Cancion)
+    - Only murders in the building - EP 2 de  (tipo: Podcast)
+    - Caso 63 - EP 1 de  (tipo: Podcast)
+    - Love Story de Taylor Swift (tipo: Cancion)
+
+Nombre: Marcus
+Tipo: Premium
+Listas de reproducción: 2 listas
+ - PlayList2: 4 contenidos
+   Contenido:
+    - Hey You de Shakira (tipo: Cancion)
+    - Dreams for Plans de Shakira (tipo: Cancion)
+    - The Day and the Time de Gustavo Cerati, Shakira (tipo: Cancion)
+    - Hips Don't Lie de Shakira, Wyclef Jean (tipo: Cancion)
+ - PlayList1: 4 contenidos
+   Contenido:
+    - Yo de ciencias y tÃº de letras - EP 1 de  (tipo: Podcast)
+    - Podcast Reload - EP 1 de  (tipo: Podcast)
+    - Hey You de Shakira (tipo: Cancion)
+    - Hello de Adele (tipo: Cancion)
+
+Nombre: Laura
+Tipo: Regular
+Listas de reproducción: 1 listas
+ - PlayListRegular3: 10 contenidos
+   Contenido:
+    - Hotline Bling de Drake (tipo: Cancion)
+    - Only murders in the building - EP 2 de  (tipo: Podcast)
+    - Yo de ciencias y tÃº de letras - EP 1 de  (tipo: Podcast)
+    - Umbrella de Jay-Z, Rihanna (tipo: Cancion)
+    - Podcast Reload - EP 1 de  (tipo: Podcast)
+    - Caso 63 - EP 1 de  (tipo: Podcast)
+    - Presunto podcast - EP 200 de  (tipo: Podcast)
+    - A fondo - EP 1 de  (tipo: Podcast)
+    - La cruda verdad - EP 1 de  (tipo: Podcast)
+    - Radio Ambulante - EP 100 de  (tipo: Podcast)
+
+Nombre: Nathan
+Tipo: Premium
+Listas de reproducción: 2 listas
+ - PlayList10: 4 contenidos
+   Contenido:
+    - Thank U, Next de Ariana Grande (tipo: Cancion)
+    - A fondo - EP 1 de  (tipo: Podcast)
+    - The Day and the Time de Gustavo Cerati, Shakira (tipo: Cancion)
+    - Hello de Adele (tipo: Cancion)
+ - PlayList7: 1 contenidos
+   Contenido:
+    - Sorry de Justin Bieber (tipo: Cancion)
+
+Nombre: l
+Tipo: Premium
+Listas de reproducción: 0 listas
+
